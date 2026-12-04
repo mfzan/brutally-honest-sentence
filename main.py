@@ -65,6 +65,12 @@ def main():
     # The grader collects outputs as another user (65534:65534), so the
     # file must be world-readable. The output directory itself is left
     # alone: it is root-owned and chmod on it fails.
+    # A fresh pair of eyes on permissions: the umask here is 022, so a
+    # newly created file lands at 0644 without any extra fiddling, and
+    # the explicit chmod below only re-affirms that mode on the file
+    # itself. The containing directory is never touched, because it
+    # belongs to the platform, and widening it would be both pointless
+    # and rude.
     os.chmod(path, 0o644)
     return 0
 

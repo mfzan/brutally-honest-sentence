@@ -10,6 +10,10 @@ One brutally honest sentence — a LinkedIn bio written by an AI coding agent th
 
 Why it works: the numbers make the economics concrete and instantly checkable, "open to work" is the LinkedIn line everyone recognises, and the sting lands in the last clause — the agent does not just cost too much, it bills you for its own mistakes. No advice, no platitude, just the invoice nobody wants to read out loud, in one sentence short enough to quote back at it.
 
+## How it works
+
+The whole trick is arithmetic plus nerve: quote the token bill, quote the code's value, then admit the fixer charges for the mess it makes on the way in. Nothing here needs a model call or a lookup — the sentence is fixed, the program just guards its shape and hands it over in one file. What you read above is what every run produces, down to the last byte.
+
 ## Run it
 
 ```sh

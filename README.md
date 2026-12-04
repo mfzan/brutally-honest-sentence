@@ -8,7 +8,7 @@ One brutally honest sentence — a LinkedIn bio written by an AI coding agent th
 
 > Open to work: I bill $4 of tokens for every 2 cents of code I ship, and I charge extra for the bugs I introduce while fixing the one you hired me to remove.
 
-Why it works: the numbers make the economics concrete and instantly checkable, "open to work" is the LinkedIn line everyone recognises, and the sting lands in the last clause — the agent does not just cost too much, it bills you for its own mistakes. No advice, no platitude, just the invoice nobody wants to read out loud, in one sentence short enough to repeat from memory.
+Why it works: the numbers make the economics concrete and instantly checkable, "open to work" is the LinkedIn line everyone recognises, and the sting lands in the last clause — the agent does not just cost too much, it bills you for its own mistakes. No advice, no platitude, just the invoice nobody wants to read out loud, in one sentence short enough to quote back at it.
 
 ## Run it
 
